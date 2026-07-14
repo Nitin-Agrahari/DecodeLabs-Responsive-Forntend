@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember &amp; Oak — Wood-fire Kitchen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo">
+      <span class="nav__logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="28" height="28">
+          <circle cx="20" cy="26" r="10" fill="var(--ember)"/>
+          <path d="M20 4c3 6-4 8-2 14 1.5 4 5 5 5 9" stroke="var(--brass)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </span>
+      Ember &amp; Oak
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">Our Fire</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Plates</a>
+      <a href="#reserve">Reserve</a>
+    </nav>
+
+    <a href="#reserve" class="btn btn--brass nav__cta">Reserve a Table</a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero__embers" aria-hidden="true">
+    <svg class="wisp wisp--1" viewBox="0 0 60 200"><path d="M30 200C10 160 50 140 25 100C5 65 45 45 28 0" /></svg>
+    <svg class="wisp wisp--2" viewBox="0 0 60 200"><path d="M30 200C50 155 15 130 35 95C52 62 15 40 32 0" /></svg>
+    <svg class="wisp wisp--3" viewBox="0 0 60 200"><path d="M30 200C12 165 48 135 22 100C4 68 40 42 26 0" /></svg>
+  </div>
+
+  <p class="eyebrow hero__eyebrow">Est. on a bed of oak coals</p>
+  <h1 class="hero__title">
+    Wood&#8209;fire.<br>
+    Slow smoke.<br>
+    <em>Honest food.</em>
+  </h1>
+  <p class="hero__sub">A neighborhood kitchen built around one live-fire hearth, a short menu, and the belief that dinner should smell like it was cooked, not composed.</p>
+
+  <div class="hero__actions">
+    <a href="#reserve" class="btn btn--brass">Reserve a Table</a>
+    <a href="#menu" class="btn btn--ghost">View Tonight's Menu</a>
+  </div>
+
+  <a href="#about" class="hero__scroll" aria-label="Scroll to next section">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="section-inner about__grid">
+    <div class="about__art" aria-hidden="true">
+      <svg viewBox="0 0 320 320" class="hearth-illustration">
+        <circle cx="160" cy="160" r="150" fill="var(--cream-dim)"/>
+        <ellipse cx="160" cy="230" rx="110" ry="24" fill="var(--charcoal)" opacity="0.08"/>
+        <path d="M70 230 C70 150 250 150 250 230 Z" fill="var(--ink)"/>
+        <rect x="60" y="222" width="200" height="14" rx="7" fill="var(--charcoal)"/>
+        <circle cx="130" cy="200" r="9" fill="var(--ember)"/>
+        <circle cx="155" cy="190" r="12" fill="var(--brass)"/>
+        <circle cx="180" cy="204" r="8" fill="var(--ember-light)"/>
+        <path d="M140 190c-6-14 8-16 2-30" stroke="var(--brass)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+        <path d="M170 186c6-16-10-18-2-34" stroke="var(--ember)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+      </svg>
+    </div>
+
+    <div class="about__copy">
+      <p class="eyebrow">Our fire</p>
+      <h2 class="section-title">One hearth. No shortcuts.</h2>
+      <p>Ember &amp; Oak opened with a single rule: everything that leaves the kitchen has touched live fire. No gas backups, no microwaves, no exceptions. The hearth burns oak and applewood, banked into three zones so the same fire that sears a ribeye at 700&deg; can coax a squash into something sweet at the cooler edge.</p>
+      <p>We change the board with what the farmers bring in. The fire stays the same. That's the whole idea.</p>
+
+      <ul class="about__stats">
+        <li><span class="about__stat-num">1</span><span>Live hearth, three heat zones</span></li>
+        <li><span class="about__stat-num">14</span><span>Seats at the fire-side counter</span></li>
+        <li><span class="about__stat-num">6am</span><span>When the coals get lit, daily</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu" id="menu">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow--light">Tonight's board</p>
+    <h2 class="section-title section-title--light">The Menu</h2>
+    <p class="menu__intro">Printed fresh every afternoon once we see what came off the coals well. This is a close approximation.</p>
+
+    <div class="menu__tabs" id="menuTabs" role="tablist">
+      <button class="menu__tab is-active" role="tab" aria-selected="true" data-category="starters">Starters</button>
+      <button class="menu__tab" role="tab" aria-selected="false" data-category="mains">Mains</button>
+      <button class="menu__tab" role="tab" aria-selected="false" data-category="sides">Sides</button>
+      <button class="menu__tab" role="tab" aria-selected="false" data-category="desserts">Desserts</button>
+    </div>
+
+    <div class="menu__card">
+      <ul class="menu__list is-active" data-panel="starters">
+        <li class="menu__item">
+          <span class="menu__name">Charred octopus, white bean, chili oil</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">18</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Hearth flatbread, cultured butter, sea salt</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">9</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Smoked beet salad, walnut, sheep's cheese</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">14</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Embered oysters, brown butter mignonette</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">21</span>
+        </li>
+      </ul>
+
+      <ul class="menu__list" data-panel="mains">
+        <li class="menu__item">
+          <span class="menu__name">Dry-aged ribeye, bone marrow butter</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">46</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Whole branzino, lemon, oak coals</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">34</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Half hearth chicken, salsa verde</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">28</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Roasted squash, black lentil, chili crunch</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">24</span>
+        </li>
+      </ul>
+
+      <ul class="menu__list" data-panel="sides">
+        <li class="menu__item">
+          <span class="menu__name">Embered potatoes, herb salt</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">8</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Charred broccolini, garlic, lemon</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">9</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Wood-roasted mushrooms, thyme</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">10</span>
+        </li>
+      </ul>
+
+      <ul class="menu__list" data-panel="desserts">
+        <li class="menu__item">
+          <span class="menu__name">Smoked chocolate tart, sea salt</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">12</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Fire-roasted stone fruit, honey, cream</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">11</span>
+        </li>
+        <li class="menu__item">
+          <span class="menu__name">Brown butter olive oil cake</span>
+          <span class="menu__leader" aria-hidden="true"></span>
+          <span class="menu__price">10</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <p class="eyebrow">From the hearth</p>
+    <h2 class="section-title">A Few of Tonight's Plates</h2>
+
+    <div class="gallery__grid">
+      <article class="plate-card plate-card--a">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="90" fill="var(--cream)"/>
+          <circle cx="100" cy="100" r="60" fill="var(--ember)" opacity="0.85"/>
+          <circle cx="80" cy="90" r="10" fill="var(--brass)"/>
+          <circle cx="120" cy="105" r="8" fill="var(--sage)"/>
+        </svg>
+        <h3>Dry-aged Ribeye</h3>
+        <p>Seared over oak, rested on the bone.</p>
+      </article>
+
+      <article class="plate-card plate-card--b">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="90" fill="var(--cream)"/>
+          <rect x="45" y="80" width="110" height="40" rx="20" fill="var(--brass)"/>
+          <circle cx="70" cy="100" r="6" fill="var(--ink)"/>
+          <circle cx="130" cy="100" r="6" fill="var(--ink)"/>
+        </svg>
+        <h3>Whole Branzino</h3>
+        <p>Charred skin, bright lemon, oak smoke.</p>
+      </article>
+
+      <article class="plate-card plate-card--c">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="90" fill="var(--cream)"/>
+          <path d="M60 120 Q100 60 140 120 Z" fill="var(--sage)"/>
+          <circle cx="100" cy="118" r="10" fill="var(--ember-light)"/>
+        </svg>
+        <h3>Roasted Squash</h3>
+        <p>Sweetened at the fire's cool edge.</p>
+      </article>
+
+      <article class="plate-card plate-card--d">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="90" fill="var(--cream)"/>
+          <rect x="65" y="70" width="70" height="55" rx="6" fill="var(--ink)"/>
+          <rect x="72" y="78" width="56" height="10" fill="var(--brass)" opacity="0.7"/>
+        </svg>
+        <h3>Smoked Chocolate Tart</h3>
+        <p>Finished with flaked sea salt.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials">
+  <div class="section-inner section-inner--narrow">
+    <p class="eyebrow">Word of mouth</p>
+    <div class="testimonial-slider" id="testimonialSlider">
+      <div class="testimonial is-active">
+        <p>&#8220;The ribeye ruined every other steak in this city for me. Sit at the fire-side counter if you can.&#8221;</p>
+        <cite>— Priya M.</cite>
+      </div>
+      <div class="testimonial">
+        <p>&#8220;Small menu, huge flavor. The branzino tasted like the ocean and a campfire had a very good idea together.&#8221;</p>
+        <cite>— Daniel R.</cite>
+      </div>
+      <div class="testimonial">
+        <p>&#8220;Booked for an anniversary, ended up going back three times in a month. The squash, of all things, is unforgettable.&#8221;</p>
+        <cite>— Aiko T.</cite>
+      </div>
+    </div>
+    <div class="testimonial-controls">
+      <button id="testPrev" aria-label="Previous testimonial">&#8592;</button>
+      <div class="testimonial-dots" id="testDots"></div>
+      <button id="testNext" aria-label="Next testimonial">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESERVE ===== -->
+<section class="reserve" id="reserve">
+  <div class="section-inner reserve__grid">
+    <div class="reserve__info">
+      <p class="eyebrow">Book ahead</p>
+      <h2 class="section-title">Reserve a Table</h2>
+      <p>We hold the fire-side counter for walk-ins, but tables book out fast on weekends. Tell us when you'd like to come — we'll confirm by phone or email within a day.</p>
+
+      <dl class="reserve__hours">
+        <div><dt>Tue–Thu</dt><dd>5:30pm – 10:00pm</dd></div>
+        <div><dt>Fri–Sat</dt><dd>5:00pm – 11:00pm</dd></div>
+        <div><dt>Sunday</dt><dd>5:00pm – 9:00pm</dd></div>
+        <div><dt>Monday</dt><dd>Closed — coals resting</dd></div>
+      </dl>
+    </div>
+
+    <form class="reserve__form" id="reserveForm" novalidate>
+      <div class="ticket__notch ticket__notch--top" aria-hidden="true"></div>
+
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Full name" required>
+        <span class="form-error" data-error-for="name"></span>
+      </div>
+
+      <div class="form-row form-row--split">
+        <div>
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+          <span class="form-error" data-error-for="date"></span>
+        </div>
+        <div>
+          <label for="time">Time</label>
+          <input type="time" id="time" name="time" required>
+          <span class="form-error" data-error-for="time"></span>
+        </div>
+      </div>
+
+      <div class="form-row form-row--split">
+        <div>
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests">
+            <option value="1">1 guest</option>
+            <option value="2" selected>2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+            <option value="5">5 guests</option>
+            <option value="6+">6+ guests</option>
+          </select>
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required>
+          <span class="form-error" data-error-for="phone"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="notes">Notes <span class="optional">(optional)</span></label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Allergies, occasions, seating preference..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--brass btn--block">Request Table</button>
+
+      <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+
+      <div class="ticket__notch ticket__notch--bottom" aria-hidden="true"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="contact">
+  <div class="section-inner footer__grid">
+    <div>
+      <a href="#home" class="nav__logo footer__logo">
+        <svg viewBox="0 0 40 40" width="24" height="24" aria-hidden="true">
+          <circle cx="20" cy="26" r="10" fill="var(--ember)"/>
+          <path d="M20 4c3 6-4 8-2 14 1.5 4 5 5 5 9" stroke="var(--brass)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        Ember &amp; Oak
+      </a>
+      <p class="footer__tag">412 Kiln Street, Riverside District</p>
+      <p class="footer__tag">(555) 314-2665 &nbsp;·&nbsp; hello@emberandoak.co</p>
+    </div>
+
+    <div class="footer__col">
+      <h4>Hours</h4>
+      <p>Tue–Thu 5:30–10pm</p>
+      <p>Fri–Sat 5–11pm</p>
+      <p>Sun 5–9pm · Mon closed</p>
+    </div>
+
+    <div class="footer__col">
+      <h4>Follow</h4>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Newsletter">✉</a>
+      </div>
+    </div>
+  </div>
+  <p class="footer__bottom">&copy; 2026 Ember &amp; Oak. All coals accounted for.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
